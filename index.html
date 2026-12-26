@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="vi" class="bi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đừng Tan Nhé! (Don't Melt!): che nắng cho người tuyết</title>
+<meta name="description" content="Trò chơi pixel art một ngón tay: kéo mặt trời, bóng râm chạy ngược lại, che cho người tuyết đi khắp Việt Nam mà không tan chảy.">
+<link rel="canonical" href="https://dungtannhe.vietlubu.dev/">
+<meta name="theme-color" content="#bde6f4">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Đừng Tan Nhé!">
+<meta property="og:url" content="https://dungtannhe.vietlubu.dev/">
+<meta property="og:title" content="Đừng Tan Nhé! (Don't Melt!)">
+<meta property="og:description" content="Bạn không điều khiển người tuyết. Bạn điều khiển mặt trời.">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://dungtannhe.vietlubu.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Đừng Tan Nhé! (Don't Melt!)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Đừng Tan Nhé! (Don't Melt!)">
+<meta name="twitter:description" content="Bạn không điều khiển người tuyết. Bạn điều khiển mặt trời.">
+<meta name="twitter:image" content="https://dungtannhe.vietlubu.dev/assets/og.png">
+<link rel="preload" href="assets/fonts/VT323-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<div class="hero">
+  <header class="bar wrap">
+    <div class="switch" role="group" aria-label="Ngôn ngữ / Language">
+      <button class="btn" type="button" data-lang="vi" aria-pressed="true" aria-label="VI, tiếng Việt">VI</button>
+      <button class="btn" type="button" data-lang="en" aria-pressed="false" aria-label="EN, English">EN</button>
+    </div>
+  </header>
+
+  <div class="pitch wrap">
+    <h1 class="logo">
+      <img lang="vi" src="assets/logo-vi.png" alt="Đừng Tan Nhé!">
+      <img lang="en" src="assets/logo-en.png" alt="Don't Melt!">
+    </h1>
+    <p><span lang="vi">Bạn không điều khiển người tuyết.<br>Bạn điều khiển mặt trời.</span><span lang="en">You don't control the snowman.<br>You control the sun.</span></p>
+    <a class="btn" href="play/" data-play><span lang="vi">Chơi ngay trên web</span><span lang="en">Play in your browser</span></a>
+    <p class="soon"><span lang="vi">Sắp có trên Google Play</span><span lang="en">Coming soon to Google Play</span></p>
+  </div>
+
+  <div class="scene">
+    <svg class="rays" aria-hidden="true"><polygon/><path fill="none"/></svg>
+    <i class="ground"></i>
+    <i class="shadow"></i>
+    <i class="px px-cart cart" aria-hidden="true"></i>
+    <i class="px px-cloud-s cloud" aria-hidden="true"></i>
+    <i class="px px-hot man" aria-hidden="true"></i>
+    <p class="hint panel" aria-live="polite"><span class="hot"><span lang="vi">Nóng quá! Kéo mặt trời để che nắng cho chú.</span><span lang="en">Too hot! Drag the sun to give him some shade.</span></span><span class="cool"><span lang="vi">Mát quá! Chú ở trong bóng râm rồi.</span><span lang="en">Much better! He is in the shade.</span></span></p>
+    <label class="vh" for="sun"><span lang="vi">Kéo mặt trời</span><span lang="en">Drag the sun</span></label>
+    <input class="sun" id="sun" type="range" min="0" max="100" value="75" autocomplete="off">
+  </div>
+</div>
+
+<main>
+  <section class="play" aria-labelledby="h-play">
+    <div class="wrap">
+      <div>
+        <i class="px px-skin-classic perch" aria-hidden="true"></i>
+        <div class="panel">
+          <h2 id="h-play"><span lang="vi">Chơi ngay tại đây</span><span lang="en">Play it right here</span></h2>
+          <p><span lang="vi">Bản web là bản chơi thử: tiến trình lưu ngay trên trình duyệt này, không có quảng cáo và không bán gói nạp.</span><span lang="en">The web version is a demo: your progress is saved in this browser, and there are no ads and no purchases.</span></p>
+        </div>
+      </div>
+      <div class="phone">
+        <img class="shot" lang="vi" src="assets/shots/home-vi.png" width="540" height="960" loading="lazy" alt="">
+        <img class="shot" lang="en" src="assets/shots/home-en.png" width="540" height="960" loading="lazy" alt="">
+        <a class="btn" href="play/" data-play><span lang="vi">Chơi</span><span lang="en">Play</span><span class="vh"> <span lang="vi">Đừng Tan Nhé!</span><span lang="en">Don't Melt!</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="h-how">
+    <div class="wrap">
+      <h2 id="h-how"><span lang="vi">Cách chơi</span><span lang="en">How it plays</span></h2>
+      <ol class="steps">
+        <li>
+          <div class="pic" aria-hidden="true"><i class="px px-sun" style="left:80px;top:12px" aria-hidden="true"></i><i class="px px-hand" style="left:140px;top:72px" aria-hidden="true"></i></div>
+          <h3>1. <span lang="vi">Kéo mặt trời</span><span lang="en">Drag the sun</span></h3>
+          <p><span lang="vi">Vuốt trái, phải ở bất kỳ đâu trên màn hình để kéo mặt trời. Người tuyết tự đi.</span><span lang="en">Swipe left and right anywhere on the screen to move the sun. The snowman walks on his own.</span></p>
+        </li>
+        <li>
+          <div class="pic" aria-hidden="true"><i class="px px-sun" style="left:8px;top:4px" aria-hidden="true"></i><i class="px px-cloud-s" style="left:100px;top:88px" aria-hidden="true"></i><i class="cast" style="left:135px;width:162px"></i></div>
+          <h3>2. <span lang="vi">Bóng chạy ngược lại</span><span lang="en">Shadows run the other way</span></h3>
+          <p><span lang="vi">Mặt trời sang trái thì bóng chạy sang phải. Vật càng cao, bóng càng rộng và chạy càng nhanh.</span><span lang="en">Move the sun left and the shadows slide right. The higher the object, the wider and faster its shadow.</span></p>
+        </li>
+        <li>
+          <div class="pic" aria-hidden="true"><i class="cast" style="left:24px;width:132px"></i><i class="px px-skin-classic" style="left:52px;bottom:12px" aria-hidden="true"></i><i class="px px-cart" style="left:180px;bottom:14px" aria-hidden="true"></i></div>
+          <h3>3. <span lang="vi">Đưa chú tới tủ kem</span><span lang="en">Get him to the freezer</span></h3>
+          <p><span lang="vi">Ra nắng là chú tan và nhỏ dần. Giữ chú trong bóng râm cho tới khi về tới tủ kem.</span><span lang="en">He melts and shrinks in the sun. Keep him in the shade until he reaches the ice-cream freezer.</span></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="inside" aria-labelledby="h-inside">
+    <div class="wrap">
+      <h2 id="h-inside"><span lang="vi">Từ Sa Pa xuống tới Miền Tây</span><span lang="en">From Sa Pa down to the Mekong Delta</span></h2>
+      <p><span lang="vi">Sáu vùng của Việt Nam, mỗi vùng tám màn. Vùng nào cũng có cảnh riêng, vật đổ bóng riêng và một thử thách mới.</span><span lang="en">Six regions of Vietnam with eight levels each. Every region has its own scenery, its own things that cast shadows and a new idea.</span></p>
+      <ol class="route">
+        <li>
+          <i class="px px-land-sapa" aria-hidden="true"></i>
+          <div>
+            <h3>Sa Pa</h3>
+            <p><span lang="vi">Mây trôi qua ruộng bậc thang</span><span lang="en">Clouds drift over the rice terraces</span></p>
+          </div>
+        </li>
+        <li>
+          <i class="px px-land-hanoi" aria-hidden="true"></i>
+          <div>
+            <h3><span lang="vi">Hà Nội</span><span lang="en">Hanoi</span></h3>
+            <p><span lang="vi">Phố cổ phơi áo, nắng xuyên dây điện</span><span lang="en">Washing lines and sunbeams in the Old Quarter</span></p>
+          </div>
+        </li>
+        <li>
+          <i class="px px-land-halong" aria-hidden="true"></i>
+          <div>
+            <h3><span lang="vi">Vịnh Hạ Long</span><span lang="en">Ha Long Bay</span></h3>
+            <p><span lang="vi">Cánh buồm nâu lướt giữa nghìn đảo đá</span><span lang="en">Brown sails glide between a thousand islands</span></p>
+          </div>
+        </li>
+        <li>
+          <i class="px px-land-hoian" aria-hidden="true"></i>
+          <div>
+            <h3><span lang="vi">Hội An</span><span lang="en">Hoi An</span></h3>
+            <p><span lang="vi">Đèn lồng giăng lối, cổng thấp chờ người nhỏ</span><span lang="en">Lantern-lit lanes and gates for the small</span></p>
+          </div>
+        </li>
+        <li>
+          <i class="px px-land-muine" aria-hidden="true"></i>
+          <div>
+            <h3><span lang="vi">Mũi Né</span><span lang="en">Mui Ne</span></h3>
+            <p><span lang="vi">Đồi cát đỏ, nắng gắt như rang</span><span lang="en">Red dunes under a scorching sun</span></p>
+          </div>
+        </li>
+        <li>
+          <i class="px px-land-mientay" aria-hidden="true"></i>
+          <div>
+            <h3><span lang="vi">Miền Tây</span><span lang="en">Mekong Delta</span></h3>
+            <p><span lang="vi">Mưa rào mát lạnh trên chợ nổi</span><span lang="en">Cool showers over the floating markets</span></p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="looks">
+        <h3><span lang="vi">Tám bộ trang phục</span><span lang="en">Eight outfits</span></h3>
+        <p><span lang="vi">Mặc cho đẹp thôi, không bộ nào thay đổi luật chơi.</span><span lang="en">Only for looks: none of them changes the rules.</span></p>
+        <ul class="parade">
+          <li><i class="px px-skin-classic" aria-hidden="true"></i><span lang="vi">Người tuyết</span><span lang="en">Classic snowman</span></li>
+          <li><i class="px px-skin-non-la" aria-hidden="true"></i><span lang="vi">Nón lá</span><span lang="en">Conical hat</span></li>
+          <li><i class="px px-skin-co-do" aria-hidden="true"></i><span lang="vi">Cờ đỏ sao vàng</span><span lang="en">Red flag scarf</span></li>
+          <li><i class="px px-skin-ao-dai" aria-hidden="true"></i>Áo dài</li>
+          <li><i class="px px-skin-tho-cam" aria-hidden="true"></i><span lang="vi">Thổ cẩm</span><span lang="en">Brocade</span></li>
+          <li><i class="px px-skin-bien" aria-hidden="true"></i><span lang="vi">Đi biển</span><span lang="en">Beach day</span></li>
+          <li><i class="px px-skin-lan" aria-hidden="true"></i><span lang="vi">Múa lân</span><span lang="en">Lion dance</span></li>
+          <li><i class="px px-skin-rong" aria-hidden="true"></i><span lang="vi">Rồng vàng</span><span lang="en">Golden dragon</span></li>
+        </ul>
+      </div>
+
+      <dl class="more">
+        <div>
+          <dt><span lang="vi">Vô tận</span><span lang="en">Endless</span></dt>
+          <dd><span lang="vi">Mở sau khi qua màn 1-5. Càng đi xa, chú bước càng nhanh và nắng càng gắt.</span><span lang="en">Unlocks after level 1-5. The farther he goes, the faster he walks and the harsher the sun gets.</span></dd>
+        </div>
+        <div>
+          <dt><span lang="vi">Chủ đề</span><span lang="en">Themes</span></dt>
+          <dd><span lang="vi">Chơi Vô tận với cảnh và vật cản của vùng bạn thích. Qua hết một vùng là có chủ đề của vùng đó.</span><span lang="en">Play Endless with the scenery and obstacles of the region you like. Finish a region and its theme is yours.</span></dd>
+        </div>
+        <div>
+          <dt><span lang="vi">Quà mỗi ngày</span><span lang="en">Daily gift</span></dt>
+          <dd><span lang="vi">Quà theo chu kỳ bảy ngày: xu để đổi trang phục, chủ đề, và kem để hồi sinh.</span><span lang="en">Gifts on a seven-day cycle: coins for outfits and themes, and ice creams that bring the snowman back.</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="shots" aria-labelledby="h-shots">
+    <h2 class="wrap" id="h-shots"><span lang="vi">Ảnh trong trò chơi</span><span lang="en">Screenshots</span></h2>
+    <div class="reel" role="region" aria-labelledby="h-shots" tabindex="0">
+        <figure>
+          <img class="shot" lang="vi" src="assets/shots/home-vi.png" width="540" height="960" loading="lazy" decoding="async" alt="Màn hình chính với nút Chơi và Vô tận, người tuyết đi dưới nắng phía sau">
+          <img class="shot" lang="en" src="assets/shots/home-en.png" width="540" height="960" loading="lazy" decoding="async" alt="Home screen with the Play and Endless buttons and the snowman walking behind them">
+          <figcaption><span lang="vi">Trang chủ</span><span lang="en">Home</span></figcaption>
+        </figure>
+        <figure>
+          <img class="shot" lang="vi" src="assets/shots/map-vi.png" width="540" height="960" loading="lazy" decoding="async" alt="Bản đồ Việt Nam với sáu vùng và các màn chơi của vùng đang chọn">
+          <img class="shot" lang="en" src="assets/shots/map-en.png" width="540" height="960" loading="lazy" decoding="async" alt="Map of Vietnam with the six regions and the levels of the selected one">
+          <figcaption><span lang="vi">Bản đồ</span><span lang="en">Map</span></figcaption>
+        </figure>
+        <figure>
+          <img class="shot" lang="vi" src="assets/shots/play-vi.png" width="540" height="960" loading="lazy" decoding="async" alt="Người tuyết đi trên phố, mặt trời ở trên cao, thanh tuyết còn lại ở đầu màn hình">
+          <img class="shot" lang="en" src="assets/shots/play-en.png" width="540" height="960" loading="lazy" decoding="async" alt="The snowman walking down a street, the sun high above, his remaining snow shown at the top">
+          <figcaption><span lang="vi">Trong màn chơi</span><span lang="en">In a level</span></figcaption>
+        </figure>
+        <figure>
+          <img class="shot" lang="vi" src="assets/shots/endless-vi.png" width="540" height="960" loading="lazy" decoding="async" alt="Chế độ Vô tận với số mét đã đi ở đầu màn hình">
+          <img class="shot" lang="en" src="assets/shots/endless-en.png" width="540" height="960" loading="lazy" decoding="async" alt="Endless mode with the distance walked shown at the top">
+          <figcaption><span lang="vi">Vô tận</span><span lang="en">Endless</span></figcaption>
+        </figure>
+        <figure>
+          <img class="shot" lang="vi" src="assets/shots/shop-vi.png" width="540" height="960" loading="lazy" decoding="async" alt="Cửa hàng với các trang phục cho người tuyết">
+          <img class="shot" lang="en" src="assets/shots/shop-en.png" width="540" height="960" loading="lazy" decoding="async" alt="The shop with outfits for the snowman">
+          <figcaption><span lang="vi">Trang phục</span><span lang="en">Outfits</span></figcaption>
+        </figure>
+        <figure>
+          <img class="shot" lang="vi" src="assets/shots/results-vi.png" width="540" height="960" loading="lazy" decoding="async" alt="Màn kết quả với số sao, lượng tuyết còn lại và xu nhận được">
+          <img class="shot" lang="en" src="assets/shots/results-en.png" width="540" height="960" loading="lazy" decoding="async" alt="Results screen with the stars, the snow left and the coins earned">
+          <figcaption><span lang="vi">Kết quả</span><span lang="en">Results</span></figcaption>
+        </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Vietlubu</span>
+    <a href="privacy-policy/"><span lang="vi">Chính sách quyền riêng tư</span><span lang="en">Privacy policy</span></a>
+    <a href="mailto:baoviet3010@gmail.com">baoviet3010@gmail.com</a>
+    <span><span lang="vi">Phông chữ</span><span lang="en">Font</span>: VT323, <a href="assets/fonts/VT323-OFL.txt">SIL Open Font License</a></span>
+  </div>
+</footer>
+</body>
+</html>
